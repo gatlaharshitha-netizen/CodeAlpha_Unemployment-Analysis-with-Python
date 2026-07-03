@@ -65,4 +65,4 @@ The dataset contains unemployment-related information such as:
 - Compare unemployment trends across multiple years.
 
 ## Author
-**Harshita Gatla**
+**Harshitha Gatla**
